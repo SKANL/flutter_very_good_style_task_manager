@@ -1,0 +1,79 @@
+{
+    "@@locale": "es",
+    "counterAppBarTitle": "Contador",
+    "@counterAppBarTitle": {
+        "description": "Texto mostrado en la AppBar de la página del contador"
+    },
+    "tasksAppBarTitle": "Gestor de Tareas Inteligente",
+    "@tasksAppBarTitle": {
+        "description": "Texto mostrado en la AppBar de la página de Tareas"
+    },
+    "createTaskTitle": "Crear Nueva Tarea",
+    "@createTaskTitle": {
+        "description": "Título para la página de crear tarea"
+    },
+    "taskDetailsTitle": "Detalles de la Tarea",
+    "@taskDetailsTitle": {
+        "description": "Título para la página de detalles de tarea"
+    },
+    "taskTitleLabel": "Título de la Tarea",
+    "@taskTitleLabel": {
+        "description": "Etiqueta para el campo de título de tarea"
+    },
+    "taskTitleHint": "ej., Terminar ejercicio de Flutter",
+    "@taskTitleHint": {
+        "description": "Texto de sugerencia para entrada de título"
+    },
+    "taskDescriptionLabel": "Descripción",
+    "@taskDescriptionLabel": {
+        "description": "Etiqueta para el campo de descripción"
+    },
+    "taskDescriptionHint": "Agrega detalles sobre tu tarea...",
+    "@taskDescriptionHint": {
+        "description": "Texto de sugerencia para entrada de descripción"
+    },
+    "createTaskButton": "Crear Tarea",
+    "@createTaskButton": {
+        "description": "Texto del botón para crear nueva tarea"
+    },
+    "taskCreatedSuccess": "¡Tarea creada exitosamente!",
+    "@taskCreatedSuccess": {
+        "description": "Mensaje de éxito cuando se crea una tarea"
+    },
+    "noTasksYet": "Aún no hay tareas",
+    "@noTasksYet": {
+        "description": "Mensaje cuando la lista de tareas está vacía"
+    },
+    "tapToCreate": "Toca el botón + para crear una",
+    "@tapToCreate": {
+        "description": "Sugerencia para crear primera tarea"
+    },
+    "newTaskButton": "Nueva Tarea",
+    "@newTaskButton": {
+        "description": "Texto del botón para crear nueva tarea"
+    },
+    "errorTitle": "Error",
+    "@errorTitle": {
+        "description": "Título para mensajes de error"
+    },
+    "retryButton": "Reintentar",
+    "@retryButton": {
+        "description": "Texto del botón para reintentar acción fallida"
+    },
+    "statusLabel": "Estado:",
+    "@statusLabel": {
+        "description": "Etiqueta para el estado de la tarea"
+    },
+    "statusCompleted": "Completada",
+    "@statusCompleted": {
+        "description": "Texto de estado para tareas completadas"
+    },
+    "statusPending": "Pendiente",
+    "@statusPending": {
+        "description": "Texto de estado para tareas pendientes"
+    },
+    "viewDetails": "Ver Detalles",
+    "@viewDetails": {
+        "description": "Texto del botón para ver detalles de tarea"
+    }
+}

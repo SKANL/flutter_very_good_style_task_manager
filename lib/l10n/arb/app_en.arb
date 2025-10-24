@@ -1,0 +1,79 @@
+{
+    "@@locale": "en",
+    "counterAppBarTitle": "Counter",
+    "@counterAppBarTitle": {
+        "description": "Text shown in the AppBar of the Counter Page"
+    },
+    "tasksAppBarTitle": "Smart Task Manager",
+    "@tasksAppBarTitle": {
+        "description": "Text shown in the AppBar of the Tasks Page"
+    },
+    "createTaskTitle": "Create New Task",
+    "@createTaskTitle": {
+        "description": "Title for create task page"
+    },
+    "taskDetailsTitle": "Task Details",
+    "@taskDetailsTitle": {
+        "description": "Title for task details page"
+    },
+    "taskTitleLabel": "Task Title",
+    "@taskTitleLabel": {
+        "description": "Label for task title input field"
+    },
+    "taskTitleHint": "e.g., Finish Flutter assignment",
+    "@taskTitleHint": {
+        "description": "Hint text for task title input"
+    },
+    "taskDescriptionLabel": "Description",
+    "@taskDescriptionLabel": {
+        "description": "Label for task description input field"
+    },
+    "taskDescriptionHint": "Add details about your task...",
+    "@taskDescriptionHint": {
+        "description": "Hint text for task description input"
+    },
+    "createTaskButton": "Create Task",
+    "@createTaskButton": {
+        "description": "Button text to create a new task"
+    },
+    "taskCreatedSuccess": "Task created successfully!",
+    "@taskCreatedSuccess": {
+        "description": "Success message when task is created"
+    },
+    "noTasksYet": "No tasks yet",
+    "@noTasksYet": {
+        "description": "Message when task list is empty"
+    },
+    "tapToCreate": "Tap the + button to create one",
+    "@tapToCreate": {
+        "description": "Hint to create first task"
+    },
+    "newTaskButton": "New Task",
+    "@newTaskButton": {
+        "description": "Button text to create new task"
+    },
+    "errorTitle": "Error",
+    "@errorTitle": {
+        "description": "Title for error messages"
+    },
+    "retryButton": "Retry",
+    "@retryButton": {
+        "description": "Button text to retry failed action"
+    },
+    "statusLabel": "Status:",
+    "@statusLabel": {
+        "description": "Label for task status"
+    },
+    "statusCompleted": "Completed",
+    "@statusCompleted": {
+        "description": "Status text for completed tasks"
+    },
+    "statusPending": "Pending",
+    "@statusPending": {
+        "description": "Status text for pending tasks"
+    },
+    "viewDetails": "View Details",
+    "@viewDetails": {
+        "description": "Button text to view task details"
+    }
+}
